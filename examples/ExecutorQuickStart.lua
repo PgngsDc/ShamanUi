@@ -1,6 +1,6 @@
 -- Load ShamanUi from the ShamanUi GitHub repository.
 local Library = loadstring(game:HttpGet(
-    "https://raw.githubusercontent.com/anthonytapioca-del/ShamanUi/main/dist/ShamanUi.lua"
+    "https://raw.githubusercontent.com/PgngsDc/ShamanUi/main/dist/ShamanUi.lua"
 ))()
 
 local Window = Library:CreateWindow({
