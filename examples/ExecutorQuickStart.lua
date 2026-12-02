@@ -1,11 +1,11 @@
--- Load NocturneUI from the ShamanUi GitHub repository.
+-- Load ShamanUi from the ShamanUi GitHub repository.
 local Library = loadstring(game:HttpGet(
-    "https://raw.githubusercontent.com/anthonytapioca-del/ShamanUi/main/dist/NocturneUI.lua"
+    "https://raw.githubusercontent.com/anthonytapioca-del/ShamanUi/main/dist/ShamanUi.lua"
 ))()
 
 local Window = Library:CreateWindow({
     Title = "Example Project",
-    Subtitle = "NocturneUI client interface",
+    Subtitle = "ShamanUi client interface",
     Size = UDim2.fromOffset(900, 590),
 })
 
@@ -26,7 +26,7 @@ General:CreateButton({
     Name = "Show notification",
     Callback = function()
         Library:Notify({
-            Title = "NocturneUI",
+            Title = "ShamanUi",
             Description = "Your interface is running.",
         })
     end,
