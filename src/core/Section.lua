@@ -1,4 +1,5 @@
 local Util = require(script.Parent.Util)
+local TweenService = game:GetService("TweenService")
 local Section = {}
 Section.__index = Section
 
@@ -38,12 +39,31 @@ function Section.new(tab, name, options)
     self.Frame = Util.Make("Frame", {
         Name = "Section_" .. self.Name,
         BackgroundColor3 = theme.Surface,
+        BackgroundTransparency = 0.04,
         BorderSizePixel = 0,
         Size = UDim2.new(options.Width or 1, options.WidthOffset or 0, 0, 50),
         AutomaticSize = Enum.AutomaticSize.Y,
     }, tab.Page)
     Util.Corner(self.Frame, options.CornerRadius or 12)
-    self.Stroke = Util.Stroke(self.Frame, theme.Stroke, 0.34, 1)
+    self.Stroke = Util.Stroke(self.Frame, theme.Stroke, 0.48, 1)
+    self.Gradient = Util.Make("UIGradient", {
+        Rotation = 90,
+        Color = ColorSequence.new(theme.SurfaceAlt, theme.Surface),
+        Transparency = NumberSequence.new({
+            NumberSequenceKeypoint.new(0, 0.12),
+            NumberSequenceKeypoint.new(1, 0.48),
+        }),
+    }, self.Frame)
+    self.Frame.BackgroundTransparency = 0.3
+    Util.Tween(TweenService, self.Frame, 0.28, { BackgroundTransparency = 0.04 }, Enum.EasingStyle.Quint)
+    table.insert(self.Connections, self.Frame.MouseEnter:Connect(function()
+        Util.Tween(TweenService, self.Stroke, 0.16, { Transparency = 0.2 })
+        Util.Tween(TweenService, self.Frame, 0.16, { BackgroundTransparency = 0 })
+    end))
+    table.insert(self.Connections, self.Frame.MouseLeave:Connect(function()
+        Util.Tween(TweenService, self.Stroke, 0.2, { Transparency = 0.48 })
+        Util.Tween(TweenService, self.Frame, 0.2, { BackgroundTransparency = 0.04 })
+    end))
     Util.Padding(self.Frame, 15, 15, 12, 13)
 
     self.Header = Util.Make("Frame", {
@@ -127,6 +147,15 @@ function Section:SetDescription(value)
         self.Body.Position = UDim2.fromOffset(0, 47)
     end
     self.Description.Text = tostring(value or "")
+end
+
+function Section:ApplyTheme(theme)
+    if self.Destroyed then return end
+    self.Frame.BackgroundColor3 = theme.Surface
+    self.Stroke.Color = theme.Stroke
+    self.Gradient.Color = ColorSequence.new(theme.SurfaceAlt, theme.Surface)
+    self.Title.TextColor3 = theme.Text
+    if self.Description then self.Description.TextColor3 = theme.Muted end
 end
 
 function Section:Destroy()
