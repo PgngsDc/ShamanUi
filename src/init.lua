@@ -18,7 +18,7 @@ local Window = require(script:WaitForChild("core"):WaitForChild("Window"))
 local Config = require(script:WaitForChild("services"):WaitForChild("Config"))
 local Notifications = require(script:WaitForChild("services"):WaitForChild("Notifications"))
 
-Library.Version = "2.0.0"
+Library.Version = "2.2.0"
 Library.Theme = Theme.Default
 Library.Windows = {}
 Library.Components = {}
