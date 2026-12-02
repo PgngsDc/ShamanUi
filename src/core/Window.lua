@@ -39,7 +39,7 @@ function Window.new(library, options)
     self.Id = HttpService:GenerateGUID(false)
 
     local player = Players.LocalPlayer
-    assert(player, "NocturneUI windows must be created from a LocalScript")
+    assert(player, "ShamanUi windows must be created from a LocalScript")
     local parent = options.Parent
     if not parent then
         -- Prefer executor-provided hidden UI containers when available.
@@ -64,7 +64,7 @@ function Window.new(library, options)
     end
 
     self.Gui = Util.Make("ScreenGui", {
-        Name = "NocturneUI_" .. self.Id,
+        Name = "ShamanUi_" .. self.Id,
         ResetOnSpawn = false,
         ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
         IgnoreGuiInset = false,
@@ -100,7 +100,7 @@ function Window.new(library, options)
     local logoText = text(self.Logo, options.LogoText or "N", 16, self.Theme.Text, true)
     logoText.TextXAlignment = Enum.TextXAlignment.Center
 
-    self.Title = text(self.Topbar, options.Title or "NocturneUI", 15, self.Theme.Text, true)
+    self.Title = text(self.Topbar, options.Title or "ShamanUi", 15, self.Theme.Text, true)
     self.Title.Position = UDim2.fromOffset(45, 11)
     self.Title.Size = UDim2.new(0.55, -45, 0, 22)
 
