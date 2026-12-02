@@ -1,6 +1,6 @@
--- Replace OWNER/REPOSITORY with your GitHub repository.
+-- Load NocturneUI from the ShamanUi GitHub repository.
 local Library = loadstring(game:HttpGet(
-    "https://raw.githubusercontent.com/OWNER/REPOSITORY/main/dist/NocturneUI.lua"
+    "https://raw.githubusercontent.com/anthonytapioca-del/ShamanUi/main/dist/NocturneUI.lua"
 ))()
 
 local Window = Library:CreateWindow({
