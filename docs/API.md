@@ -24,10 +24,10 @@
 | `LogoText` | string | N |
 | `ProfileName` | string | LocalPlayer.DisplayName |
 | `ProfileSubtitle` | string | Workspace |
-| `Size` | UDim2 | 900x590 |
+| `Size` | UDim2 | 940x620 |
 | `Position` | UDim2 | center |
-| `SidebarWidth` | number | 190 |
-| `CornerRadius` | number | 16 |
+| `SidebarWidth` | number | 202 |
+| `CornerRadius` | number | 18 |
 | `DisplayOrder` | number | 20 |
 | `Parent` | Instance | PlayerGui |
 
