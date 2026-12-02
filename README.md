@@ -20,11 +20,11 @@ A modular, dark-themed Roblox Luau **UI library designed primarily for client-si
 
 ## Executor-style installation
 
-This repository is already hosted at `anthonytapioca-del/ShamanUi`. The raw loader URL is ready to use.
+This repository is already hosted at `PgngsDc/ShamanUi`. The raw loader URL is ready to use.
 
 ```lua
 local Library = loadstring(game:HttpGet(
-    "https://raw.githubusercontent.com/anthonytapioca-del/ShamanUi/main/dist/ShamanUi.lua"
+    "https://raw.githubusercontent.com/PgngsDc/ShamanUi/main/dist/ShamanUi.lua"
 ))()
 
 local Window = Library:CreateWindow({
