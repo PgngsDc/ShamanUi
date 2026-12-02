@@ -10,7 +10,7 @@ A modular, dark-themed Roblox Luau **UI library designed primarily for client-si
 - Executor-oriented loading with `loadstring(game:HttpGet(...))()` where supported
 - Optional `gethui()` GUI parenting with CoreGui and PlayerGui fallbacks
 - No dependency on a Roblox Studio ModuleScript hierarchy in the bundled build
-- Draggable, minimizable, maximizable, closable windows
+- Refined dark interface with gradient surfaces, layered borders, and soft depth\n- Animated window entrance, minimize/restore, maximize, close, and visibility transitions\n- Animated sidebar active indicator, tab hover states, and page transitions\n- Draggable, minimizable, maximizable, closable windows
 - Sidebar tabs, independently scrolling pages, and section cards
 - Toggles, checkboxes, buttons, sliders, dropdowns, searchable and multi-select dropdowns
 - Textboxes, numeric inputs, keybinds, hotkeys, color pickers, radio groups
@@ -30,7 +30,7 @@ local Library = loadstring(game:HttpGet(
 local Window = Library:CreateWindow({
     Title = "My Script",
     Subtitle = "Powered by ShamanUi",
-    Size = UDim2.fromOffset(900, 590),
+    Size = UDim2.fromOffset(940, 620),
 })
 
 local Main = Window:CreateTab("Main", "⌂")
