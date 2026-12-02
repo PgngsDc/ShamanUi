@@ -1,5 +1,5 @@
 --[[
-    NocturneUI Ultimate
+    ShamanUi Ultimate
     Modular Roblox Luau interface library.
     Client-side UI toolkit for Roblox Studio experiences.
 
