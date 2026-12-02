@@ -1,4 +1,4 @@
-# NocturneUI Ultimate
+# ShamanUi
 
 A modular, dark-themed Roblox Luau **UI library designed primarily for client-side script environments**, including executor-based Lua environments. It provides interface components only: developers build their own tabs, sections, controls, and callbacks.
 
@@ -6,7 +6,7 @@ A modular, dark-themed Roblox Luau **UI library designed primarily for client-si
 
 ## Highlights
 
-- Single-file distribution at `dist/NocturneUI.lua` for raw GitHub hosting
+- Single-file distribution at `dist/ShamanUi.lua` for raw GitHub hosting
 - Executor-oriented loading with `loadstring(game:HttpGet(...))()` where supported
 - Optional `gethui()` GUI parenting with CoreGui and PlayerGui fallbacks
 - No dependency on a Roblox Studio ModuleScript hierarchy in the bundled build
@@ -24,12 +24,12 @@ This repository is already hosted at `anthonytapioca-del/ShamanUi`. The raw load
 
 ```lua
 local Library = loadstring(game:HttpGet(
-    "https://raw.githubusercontent.com/anthonytapioca-del/ShamanUi/main/dist/NocturneUI.lua"
+    "https://raw.githubusercontent.com/anthonytapioca-del/ShamanUi/main/dist/ShamanUi.lua"
 ))()
 
 local Window = Library:CreateWindow({
     Title = "My Script",
-    Subtitle = "Powered by NocturneUI",
+    Subtitle = "Powered by ShamanUi",
     Size = UDim2.fromOffset(900, 590),
 })
 
@@ -49,7 +49,7 @@ Settings:CreateToggle({
 Settings:CreateButton({
     Name = "Example button",
     Callback = function()
-        Library:Notify({ Title = "NocturneUI", Description = "Button pressed." })
+        Library:Notify({ Title = "ShamanUi", Description = "Button pressed." })
     end,
 })
 ```
@@ -61,14 +61,14 @@ Settings:CreateButton({
 The source modules are also kept under `src/` for Studio developers. Copy the folder structure into a ModuleScript package and require its `init` module from a LocalScript.
 
 ```lua
-local Library = require(game.ReplicatedStorage.NocturneUI)
+local Library = require(game.ReplicatedStorage.ShamanUi)
 ```
 
 ## Repository layout
 
 ```text
 NocturneUI-Ultimate/
-├── dist/NocturneUI.lua     # Single-file bundled distribution
+├── dist/ShamanUi.lua     # Single-file bundled distribution
 ├── src/                    # Readable modular source
 ├── examples/               # Usage examples
 ├── docs/                   # API and component documentation
