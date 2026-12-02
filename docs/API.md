@@ -19,7 +19,7 @@
 
 | Property | Type | Default |
 |---|---|---|
-| `Title` | string | NocturneUI |
+| `Title` | string | ShamanUi |
 | `Subtitle` | string | Interface framework |
 | `LogoText` | string | N |
 | `ProfileName` | string | LocalPlayer.DisplayName |
