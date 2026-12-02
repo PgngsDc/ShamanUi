@@ -2824,7 +2824,7 @@ local Window = __require("core.Window")
 local Config = __require("services.Config")
 local Notifications = __require("services.Notifications")
 
-Library.Version = "2.0.0"
+Library.Version = "2.2.0"
 Library.Theme = Theme.Default
 Library.Windows = {}
 Library.Components = {}
