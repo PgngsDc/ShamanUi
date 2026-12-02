@@ -67,7 +67,7 @@ local Library = require(game.ReplicatedStorage.ShamanUi)
 ## Repository layout
 
 ```text
-NocturneUI-Ultimate/
+ShamanUi/
 ├── dist/ShamanUi.lua     # Single-file bundled distribution
 ├── src/                    # Readable modular source
 ├── examples/               # Usage examples
