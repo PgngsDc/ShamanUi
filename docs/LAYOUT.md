@@ -1,6 +1,6 @@
 # Layout and design guide
 
-NocturneUI uses a dashboard-style shell with a left navigation rail and a scrolling content page.
+ShamanUi uses a dashboard-style shell with a left navigation rail and a scrolling content page.
 
 ## Window sizing
 
