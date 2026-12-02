@@ -20,11 +20,11 @@ A modular, dark-themed Roblox Luau **UI library designed primarily for client-si
 
 ## Executor-style installation
 
-Publish this repository to GitHub, then replace `OWNER/REPOSITORY` below with your repository path. Use the raw URL for the bundled file.
+This repository is already hosted at `anthonytapioca-del/ShamanUi`. The raw loader URL is ready to use.
 
 ```lua
 local Library = loadstring(game:HttpGet(
-    "https://raw.githubusercontent.com/OWNER/REPOSITORY/main/dist/NocturneUI.lua"
+    "https://raw.githubusercontent.com/anthonytapioca-del/ShamanUi/main/dist/NocturneUI.lua"
 ))()
 
 local Window = Library:CreateWindow({
