@@ -1,21 +1,20 @@
 local Util = require(script.Parent.Util)
 
 local Theme = {}
-
 Theme.Default = {
-    Background = Color3.fromRGB(8, 9, 14),
-    Sidebar = Color3.fromRGB(12, 13, 20),
-    Surface = Color3.fromRGB(17, 19, 28),
-    SurfaceAlt = Color3.fromRGB(23, 25, 36),
-    SurfaceRaised = Color3.fromRGB(29, 31, 44),
-    Hover = Color3.fromRGB(36, 38, 53),
-    Stroke = Color3.fromRGB(47, 49, 66),
-    Text = Color3.fromRGB(240, 240, 248),
-    Muted = Color3.fromRGB(143, 146, 164),
-    Faint = Color3.fromRGB(95, 99, 119),
-    Accent = Color3.fromRGB(151, 123, 255),
-    AccentDark = Color3.fromRGB(83, 66, 143),
-    AccentSoft = Color3.fromRGB(44, 37, 69),
+    Background = Color3.fromRGB(9, 10, 16),
+    Sidebar = Color3.fromRGB(13, 14, 22),
+    Surface = Color3.fromRGB(19, 21, 31),
+    SurfaceAlt = Color3.fromRGB(27, 28, 43),
+    SurfaceRaised = Color3.fromRGB(35, 36, 53),
+    Hover = Color3.fromRGB(43, 42, 64),
+    Stroke = Color3.fromRGB(65, 61, 91),
+    Text = Color3.fromRGB(245, 244, 252),
+    Muted = Color3.fromRGB(157, 158, 180),
+    Faint = Color3.fromRGB(103, 105, 130),
+    Accent = Color3.fromRGB(169, 133, 255),
+    AccentDark = Color3.fromRGB(103, 76, 180),
+    AccentSoft = Color3.fromRGB(53, 43, 83),
     Success = Color3.fromRGB(119, 211, 165),
     Warning = Color3.fromRGB(242, 190, 108),
     Danger = Color3.fromRGB(237, 111, 129),
@@ -29,7 +28,7 @@ function Theme.Merge(target, overrides)
         if target[key] ~= nil and typeof(value) == typeof(target[key]) then
             target[key] = value
         else
-            warn("[NocturneUI] Ignoring invalid theme value:", key)
+            warn("[ShamanUi] Ignoring invalid theme value:", key)
         end
     end
     return target
