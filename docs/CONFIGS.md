@@ -1,6 +1,6 @@
 # Config saving and loading
 
-NocturneUI includes JSON encoding and an adapter-based persistence layer.
+ShamanUi includes JSON encoding and an adapter-based persistence layer.
 
 ```lua
 local Store = UI:CreateConfigStore({
